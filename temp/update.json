@@ -7,8 +7,8 @@
         "*"
       ],
       "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/MC888D/zbox-migrate-MC888D-20261223.tar.gz",
-      "sha256": "fcbc5e0fb3edc767899ea7cace0d5d5da8a1f2375714a52fb107a448189b6bcf",
-      "size": 18459823,
+      "sha256": "24de5ecf5ae83757545a08a186a31477cfa7074dcd5cf830a8a38908bf624163",
+      "size": 21175738,
       "vpn_html_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/MC888D/vpn.html",
       "vpn_html_sha256": "b0e22089620e04f9b049ea44e3643bf136af322b58ef3e69fafbeac79979d534"
     },
@@ -17,9 +17,19 @@
         "*"
       ],
       "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/G5B/zbox-migrate-G5B-20261223.tar.gz",
-      "sha256": "6706d27923e4f733d64351f604d9dafc84186d37f028a9d6e622912129b2c3f7",
-      "size": 18459819,
+      "sha256": "0a6a8f69720397e4ad1691cb2a139d49d44c8b4948f8d33657e440e9e37cc9c7",
+      "size": 21175738,
       "vpn_html_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/G5B/vpn.html",
+      "vpn_html_sha256": "b0e22089620e04f9b049ea44e3643bf136af322b58ef3e69fafbeac79979d534"
+    },
+    "U50": {
+      "firmware": [
+        "*"
+      ],
+      "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/U50/zbox-migrate-U50-20261223.tar.gz",
+      "sha256": "bdc835caa8aefcc9b5d10bf8130ecd4e78b2ac4036251a4e4a87b669238ae3c0",
+      "size": 21412585,
+      "vpn_html_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/U50/vpn.html",
       "vpn_html_sha256": "b0e22089620e04f9b049ea44e3643bf136af322b58ef3e69fafbeac79979d534"
     }
   },
