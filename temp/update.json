@@ -1,6 +1,6 @@
 {
   "schema": "migrate-1",
-  "release_date": "2026-11-11",
+  "release_date": "2026-12-23",
   "targets": {
     "U50": {
       "firmware": [
@@ -16,13 +16,23 @@
       "firmware": [
         "*"
       ],
-      "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/MC888D/zbox-migrate-MC888D-20261111.tar.gz",
-      "sha256": "a44e6465314d05b575c444e0fd5df6f0da229e5a2284572c7f284983bb84d431",
-      "size": 23531112,
+      "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/MC888D/zbox-migrate-MC888D-20261223.tar.gz",
+      "sha256": "d5ba0b5183ed66d29baac070517c6ab7ba00a77ae26833744b30dddb0a1444cc",
+      "size": 18403422,
       "vpn_html_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/MC888D/vpn.html",
+      "vpn_html_sha256": "b0e22089620e04f9b049ea44e3643bf136af322b58ef3e69fafbeac79979d534"
+    },
+    "G5B": {
+      "firmware": [
+        "*"
+      ],
+      "bundle_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/G5B/zbox-migrate-G5B-20261223.tar.gz",
+      "sha256": "7aa6ff21a32ffff24eb3fc4dfe35b2457249fb0e9c0143d8da9323488ed8f6ab",
+      "size": 18403419,
+      "vpn_html_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/G5B/vpn.html",
       "vpn_html_sha256": "b0e22089620e04f9b049ea44e3643bf136af322b58ef3e69fafbeac79979d534"
     }
   },
   "binary_url": "https://raw.githubusercontent.com/oresanju/zbox/main/temp/bin/z_update_v2",
-  "binary_sha256": "e2b07ebfb2362304fa04886b3abc09d5b1303c1008594d93ce4425cb4f13cc2a"
+  "binary_sha256": "cba2586cc4571ae6f6790b7f950b5a0c71b70bb407a528f235e0cff126e6ca2e"
 }
